@@ -1,0 +1,433 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: #171212;
+}
+
+header {
+    height: 65px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #171212;
+}
+
+nav ul li{
+    display: inline;
+    margin-left: 36px;
+}
+
+nav button {
+    margin-left: 32px;
+    color: white;
+    background-color: #ED662B;
+    width: 128px;
+    height: 40px;
+    border-radius: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+main {
+    padding-top: 20px;
+}
+
+.container-main {
+    margin: 0 auto;
+    width: 928px;
+    height: 480px;
+    background: url(./assets/imagem_principal.png); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 110px 35px 130px;
+    color: white;
+    text-align: center;
+}
+
+.container-main h2 {
+    font-size: 48px;
+    margin-bottom: 26px;
+}
+
+.button-main {
+    margin-top: 49px;
+}
+
+.button-main button {
+    background-color: #ED662B;
+    width: 150px;
+    height: 48px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    margin-left: 12px;
+}
+
+#solicite {
+    width: 189px;
+    height: 48px;
+    color: #171212;
+    background-color: #F5F2F0;
+}
+
+.services {
+    margin: 56px auto;
+    width: 928px;
+    display: grid;
+    
+}
+
+.services-title {
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.type-services {
+    width: 223px;
+    height: 157px;
+    border: 1px solid #E5DEDB;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.type-services img {
+    margin-bottom: 12px;
+}
+
+.type-services h3 {
+    color: #171212;
+    font-size: 16px;
+}
+
+.type-services p {
+    margin-top: 4px;
+    color: #8A6E61;
+    font-size: 14px;
+}
+
+.depoimentos {
+    width: 928px;
+    margin: 120px auto;
+    height: 40vh;
+}
+
+.title-depoimentos {
+    text-align: center;
+}
+
+.container-depoimentos {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.depoimento {
+    width: 100%;
+    margin: 8px;
+    border: 1px solid #8A6E61;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.descricao-depoimento {
+    display: flex;
+}
+
+.nome-depoimento {
+    margin-left: 10px;
+}
+
+.nome-depoimento p {
+    color: #8A6E61;
+}
+
+.descricao-depoimento img {
+    width: 50px;
+    height: 50px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 50%;
+}
+
+.comentario p {
+    margin-top: 12px;
+    color: #8A6E61;
+}
+
+.contato {
+    width: 928px;
+    margin: 20px auto;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form input {
+    width: 448px;
+    height: 56px;
+    margin-top: 24px;
+    background-color: #F5F2F0;
+    color: #8A6E61;
+    border: none;
+    border-radius: 8px;
+    padding-left: 8px;
+}
+
+
+.form-enviar {
+    float: right;
+    margin-top: 24px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.form-enviar button {
+    background-color: #ED662B;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    width: 84px;
+    height: 40px;
+}
+
+footer {
+    position: absolute;
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    color:#8A6E61;
+    flex-direction: column;
+    margin: 210px auto;
+    width: 100%;
+}
+
+
+footer p, i {
+    color: #8A6E61;
+}
+
+
+@media  screen and (max-width: 950px) {
+    .container-main {
+        width: 728px;
+    }   
+
+    .services {
+        width: 728px;
+        text-align: center;
+    }
+    .services-container {
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    justify-items: center;
+    }
+    .type-services {
+        width: 100%;
+    }
+
+    .depoimentos {
+        width: 728px;
+    }
+
+    .container-depoimentos {
+        flex-direction: column;
+        align-items: center;
+    }
+    .depoimento {
+        width: 628px;
+    }
+
+    .contato {
+        width: 728px;
+        text-align: center;
+        margin-top: 320px;
+    }
+}
+
+@media screen and (max-width: 920px) {
+    .logo {
+        text-align: center;
+        width: 100%;
+    }
+    nav {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 750px) {
+    .container-main {
+        width: 100%;
+    }
+
+    .container-main img {
+        width: 100%;
+    }
+
+    .services {
+        width: 628px;
+    }
+
+    .depoimentos {
+        width: 628px;
+    }
+
+    .contato {
+        width: 628px;
+    }
+
+    .form-enviar {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .container-main {
+        width: 100%;
+    }
+
+    .container-main p {
+        color:#E5DEDB;
+    }
+
+    .container-main img {
+        width: 100%;
+    }
+
+    .services {
+        width: 428px;
+    }
+
+    .depoimentos {
+        width: 428px;
+    }
+    .depoimento {
+        width: 328px;
+    }
+
+    .contato {
+        width: 428px;
+    }
+
+    .form-enviar {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 535px) {
+    .container-main {
+        margin: 0 auto;
+        padding: 80px 0;
+    }
+
+    .container-main h2 {
+        font-size: 32px;
+        margin-bottom: 8px;
+    }
+
+    .container-main p {
+        font-size: 14px;
+    }
+
+    .type-services p {
+        font-size: 12px;
+    }
+
+    .comentario p {
+        font-size: 14px;
+    }
+
+    .form input {
+        width: 400px;
+        margin: 10px auto;
+    }
+}
+
+@media screen and (max-width: 465px) {
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .container-main h2 {
+        font-size: 28px;
+    }
+
+    .container-main h2, p {
+        width: 80%;
+    }
+
+    .button-main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .button-main button {
+        margin-top: 12px;
+    }
+
+    .type-services {
+        width: 100%;
+    }
+
+    .services {
+        width: 300px;
+    }
+
+    .contato {
+        width: 300px;
+    }
+
+    .form input {
+        width: 300px;
+    }
+
+    .depoimentos {
+        width: 300px;
+    }
+
+    .depoimento {
+        width: 100%;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 350px) {
+    .services {
+        width: 280px;
+    }
+
+    .type-services {
+        width: 90%;
+    }
+
+    .depoimentos {
+        width: 280px;
+    }
+
+    .depoimento {
+        width: 90%;
+    }
+
+    .contato {
+        margin-top: 400px;
+    }
+}
