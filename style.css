@@ -114,6 +114,7 @@ main {
     margin-top: 4px;
     color: #8A6E61;
     font-size: 14px;
+    width: 100%;
 }
 
 .depoimentos {
@@ -160,9 +161,14 @@ main {
     border-radius: 50%;
 }
 
+.comentario {
+    width: 100%;
+}
+
 .comentario p {
     margin-top: 12px;
     color: #8A6E61;
+    width: 100%;
 }
 
 .contato {
