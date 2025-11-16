@@ -12,7 +12,8 @@ O objetivo do site é apresentar serviços, depoimentos, formulário de contato 
 
 <h3>Versão Mobile</h3>
 
-![video-versao-mobile](https://github.com/user-attachments/assets/b50d23fb-e22c-4a3d-a9a6-14c670cede87)
+
+![video-versao-mobile](https://github.com/user-attachments/assets/e6b40ba9-d12c-45ed-9227-3a2f55321159)
 
 
 
