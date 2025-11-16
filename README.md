@@ -19,7 +19,7 @@ O objetivo do site é apresentar serviços, depoimentos, formulário de contato 
 
 
 *Link do GitHub Pages*
-[https://seu-usuario.github.io/salao-dos-cachos/](https://seu-usuario.github.io/salao-dos-cachos/)
+[https://seu-usuario.github.io/salao-dos-cachos/](https://guilhermebrandaoo.github.io/Site-para-salao-de-beleza/)
 
 ---
 
